@@ -1,0 +1,40 @@
+{
+  "platform": "android",
+  "version": "1.3.0",
+  "versionCode": 10300,
+  "notes": "Every page of the website is now in the app: recipes, diet and workout builders, exercises, muscles, supplements, reports and more\nNew teal look, the same as the website\nUpdates download in the background and install with one restart\nA finished workout now shows as submitted on both the app and the website",
+  "publishedAt": "2026-12-27T09:18:52.710Z",
+  "minSupportedVersionCode": 0,
+  "apks": {
+    "arm64-v8a": {
+      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.3.0/fitness-plan-1.3.0-arm64-v8a.apk",
+      "size": 35793994,
+      "md5": "b2794dfe6dd66902bb3400efc87f6cef",
+      "sha256": "c4cd8f0001174f1fb1f3d2c5a568eb3ee8a96311311165f94d540a3cadd2eca0"
+    },
+    "armeabi-v7a": {
+      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.3.0/fitness-plan-1.3.0-armeabi-v7a.apk",
+      "size": 28650622,
+      "md5": "e14363521311e6c18f88dd950071ccef",
+      "sha256": "67a3fb973f8123115e7582805f8166156aa12f13b03114367d625abb207bbe3c"
+    },
+    "universal": {
+      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.3.0/fitness-plan-1.3.0-universal.apk",
+      "size": 99001377,
+      "md5": "e35528cf740510a8f513e9e79862f52d",
+      "sha256": "f8ed11a72a8a39a0a7bb94ff31b8a5823458f17967fbc23a63c3f22b6e2de325"
+    },
+    "x86": {
+      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.3.0/fitness-plan-1.3.0-x86.apk",
+      "size": 36854702,
+      "md5": "f4758be316c0275910f332b745666016",
+      "sha256": "289a768f889ceda7aa911e89a221dfd17256ead371f6c57b7b5db36c13f939d2"
+    },
+    "x86_64": {
+      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.3.0/fitness-plan-1.3.0-x86_64.apk",
+      "size": 36502524,
+      "md5": "b807ccd1d92cf40aee68a84c7c243dd6",
+      "sha256": "4b280d78e1297e02fdf5eeaea77b6cd566a8b55ce7cca6bb69ae83482159e34b"
+    }
+  }
+}
