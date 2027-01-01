@@ -1,40 +1,40 @@
 {
   "platform": "android",
-  "version": "1.7.0",
-  "versionCode": 10700,
-  "notes": "Train and Progress are now on one page\n\"Train today\" tells you which muscles are fresh, and warns when your next workout needs more rest first\nLook under the muscles: see the deep muscles and the bones on the 3D body\nThree more moves: handstand push-up, jumping jack and side bend\nUses less battery when the 3D body is off the screen",
-  "publishedAt": "2026-12-31T20:38:35.231Z",
+  "version": "1.7.1",
+  "versionCode": 10701,
+  "notes": "The 3D body now turns the way you drag it\nAll exercises in the splits now have a video, 34 of them our own step-by-step 3D videos",
+  "publishedAt": "2027-01-01T20:46:14.015Z",
   "minSupportedVersionCode": 0,
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.7.0/fitness-plan-1.7.0-arm64-v8a.apk",
+      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.7.1/fitness-plan-1.7.1-arm64-v8a.apk",
       "size": 42548553,
-      "md5": "523054a57e6bc0a63b59423b19df89bf",
-      "sha256": "34a7eba9c43d9263e8009c5b689fdbd5228996fc33648d3ef2f991c3f086a668"
+      "md5": "bf18f093f22d40f80c4c2edb718cdc9c",
+      "sha256": "6330220d514fdccb4dc08169aac7e36850029f8fdc51bc5f811c52c9c9efd498"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.7.0/fitness-plan-1.7.0-armeabi-v7a.apk",
+      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.7.1/fitness-plan-1.7.1-armeabi-v7a.apk",
       "size": 35372413,
-      "md5": "876c5c1dc47866e1aa294fcfc6c10870",
-      "sha256": "ed33391b8e01a630518c9559cae0dcda0255d30a02bf9b7d34af28cbfb97c94b"
+      "md5": "725e72fe2a40ec332153070532b6972e",
+      "sha256": "5db41d24c764ffb5639185a58b5473944248575b368b999c83fcc9b0b6ace7b2"
     },
     "universal": {
-      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.7.0/fitness-plan-1.7.0-universal.apk",
+      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.7.1/fitness-plan-1.7.1-universal.apk",
       "size": 106198304,
-      "md5": "3d4d69df176d78d3d66d467a34b776e6",
-      "sha256": "17bb05f6afe6d25bc201ca9b8d0fb4687501fcd6c5c936827b03230a06157ead"
+      "md5": "5a6b37aba0c373c7537e8783a04b9564",
+      "sha256": "e6450efa3567ec4aa36d3b9c312683bf6fc5bdb91a55b650878c27ec4a1249a4"
     },
     "x86": {
-      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.7.0/fitness-plan-1.7.0-x86.apk",
+      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.7.1/fitness-plan-1.7.1-x86.apk",
       "size": 43625645,
-      "md5": "cf814650484f40d609c882861400029a",
-      "sha256": "ef0c0aeb64be628a2508cdc051459188d23fc3790ad2798fa2d15d0313381646"
+      "md5": "723b25fdfda95283de6853aea2a6be9f",
+      "sha256": "1744bffe633c0619fb96e95d6df526b3599242ac9c7d859888c9e2eb28cedadf"
     },
     "x86_64": {
-      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.7.0/fitness-plan-1.7.0-x86_64.apk",
+      "url": "https://github.com/CodewithWitcher/app-release/releases/download/fitness-plan-v1.7.1/fitness-plan-1.7.1-x86_64.apk",
       "size": 43273467,
-      "md5": "856bc011cccaa45c566c08a61a945077",
-      "sha256": "81a7069795dca2ec35546ae95b9a44ce1675e6a420354631dcf8ba5e955e8d29"
+      "md5": "03ecfb93d82975ff43e1903f0e8ded7e",
+      "sha256": "7720a54bc43764d5dcf1f75420d4923ebf756d9fd7ce6c34326f7f68c2ace651"
     }
   }
 }
